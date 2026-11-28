@@ -1,5 +1,5 @@
 ---
-title: MCP
+title: MCP基础入门
 published: 2026-11-28
 updated: 2026-11-28
 description: 介绍MCP是什么，怎么用，原理是啥
