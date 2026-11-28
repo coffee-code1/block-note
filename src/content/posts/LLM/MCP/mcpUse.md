@@ -1,5 +1,5 @@
 ---
-title: MCP使用
+title: 定义MCP Server
 published: 2026-11-29
 updated: 2026-11-29
 description: 如何使用mcp，怎么自己创建mcp
