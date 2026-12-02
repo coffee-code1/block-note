@@ -79,6 +79,7 @@ public class WeatherService {
 最后调用：
 ![res](mcpUse2.png)
 ## Streamable HTTP调用
+注意的是这里需要启动项目，提供端口，才能被调用，与stdio的本地子线程不一样；<br>
 文件配置：
 ~~~yml
 spring:
